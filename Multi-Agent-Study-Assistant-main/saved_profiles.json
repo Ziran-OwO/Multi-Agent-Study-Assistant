@@ -1,0 +1,28 @@
+{
+  "C语言_0511_1941": {
+    "profile": {
+      "topic": "C语言",
+      "prerequisites": "学过C++",
+      "learning_goal": "开发一个嵌入式声源定位系统",
+      "knowledge_level": "初学者",
+      "learning_style": "视觉型和动觉型混合（看视频和动手实践）",
+      "time_available": "每天三四个小时",
+      "weak_points": "理解概念和调试代码",
+      "motivation": "为了完成某个项目"
+    },
+    "saved_at": "2026-05-11T19:41:01.851368"
+  },
+  "计算机网络_0512_2040": {
+    "profile": {
+      "topic": "计算机网络",
+      "prerequisites": "接触过网络概念和具体的协议",
+      "learning_goal": "为了考试",
+      "learning_style": "动觉型",
+      "time_available": "每天两小时",
+      "weak_points": "有些协议内容已经忘记了",
+      "motivation": "了解计算机网络如何支撑日常的互联网应用",
+      "knowledge_level": "中级"
+    },
+    "saved_at": "2026-05-12T20:40:34.320298"
+  }
+}
